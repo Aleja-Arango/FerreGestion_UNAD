@@ -1,0 +1,20 @@
+# Bases de datos locales
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Copias de seguridad
+respaldos/
+
+# Archivos temporales
+__pycache__/
+*.pyc
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Configuración privada
+.env
+.env.*
