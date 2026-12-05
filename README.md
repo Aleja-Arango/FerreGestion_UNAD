@@ -84,7 +84,19 @@ La restauración se realiza mediante SQLite y debe efectuarse con el servidor de
 
 ## Pruebas
 
-El prototipo fue evaluado mediante doce pruebas que abarcaron funcionalidades comerciales, persistencia de datos, rendimiento, usabilidad, permisos y respaldo de información.
+### Ejecución de pruebas automatizadas
+
+El proyecto incluye pruebas automatizadas desarrolladas con la biblioteca estándar de Python.
+
+Para ejecutar todas las pruebas, abrir una terminal en la carpeta principal del proyecto y utilizar el siguiente comando:
+
+```bash
+python -m unittest discover -v
+```
+
+Este comando permite ejecutar las pruebas disponibles y visualizar sus resultados en la terminal, identificando cuáles finalizaron correctamente y cuáles presentaron errores.
+
+Ademas, el prototipo fue evaluado mediante doce pruebas que abarcaron funcionalidades comerciales, persistencia de datos, rendimiento, usabilidad, permisos y respaldo de información.
 
 ## Autores
 
