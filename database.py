@@ -9,8 +9,21 @@ class ValidationError(Exception):
     pass
 
 
+class ClosingConnection(sqlite3.Connection):
+    def __exit__(self, exc_type, exc_value, traceback):
+        try:
+            return super().__exit__(exc_type, exc_value, traceback)
+        finally:
+            self.close()
+
+
 def connect(db_path=DEFAULT_DB):
-    con = sqlite3.connect(str(db_path), timeout=10, isolation_level=None)
+    con = sqlite3.connect(
+        str(db_path),
+        timeout=10,
+        isolation_level=None,
+        factory=ClosingConnection
+    )
     con.row_factory = sqlite3.Row
     con.execute('PRAGMA foreign_keys=ON')
     return con
